@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência Abner Matos | Freelancer Profissional</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/your-code.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <div class="logo">Agência <span>Abner Matos</span></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Soluções Digitais de Alta Performance</h1>
+            <p>Transformando ideias em resultados reais. Freelancer profissional pronto para elevar o nível do seu projeto.</p>
+            <a href="#contato" class="btn">Solicitar Orçamento</a>
+        </div>
+    </section>
+
+    <section id="servicos" class="services">
+        <div class="container">
+            <h2 class="section-title">Meus Serviços</h2>
+            <div class="grid-services">
+                <div class="card">
+                    <h3>Desenvolvimento Web</h3>
+                    <p>Criação de sites institucionais, landing pages e e-commerces modernos e rápidos.</p>
+                </div>
+                <div class="card">
+                    <h3>Design UI/UX</h3>
+                    <p>Interfaces intuitivas focadas na melhor experiência para o seu usuário final.</p>
+                </div>
+                <div class="card">
+                    <h3>Consultoria Digital</h3>
+                    <p>Estratégias personalizadas para melhorar sua presença online e vendas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2 class="section-title">Vamos Conversar?</h2>
+            <div class="contact-info">
+                <div class="info-item">
+                    <strong>Email:</strong>
+                    <p>abnersilvamatos4@gmail.com</p>
+                </div>
+                <div class="info-item">
+                    <strong>WhatsApp:</strong>
+                    <p>11 91324-1689</p>
+                </div>
+            </div>
+            <a href="https://wa.me/5511913241689" class="btn-whatsapp" target="_blank">Chamar no WhatsApp</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Agência Abner Matos. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
